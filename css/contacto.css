@@ -1,0 +1,101 @@
+main {
+    min-height: 65vh;
+}
+
+.page-intro {
+    max-width: 760px;
+    margin: 0 auto 2rem;
+    text-align: center;
+    padding: 3rem 2rem 0;
+}
+
+.page-intro h1 {
+    font-family: var(--font-accent);
+    line-height: 1.2;
+}
+
+.etiqueta {
+    color: var(--accent-color);
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.contacto-seccion {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem 2rem 4rem;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    background-color: var(--card-bg);
+    padding: 2rem;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(83, 50, 50, 0.1);
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.campo label {
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.8rem;
+    border: 1px solid #d5c5d5;
+    border-radius: 6px;
+    font-family: var(--font-main);
+    font-size: 1rem;
+}
+
+.campo textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: 2px solid var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.boton-enviar {
+    align-self: flex-start;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--accent-color);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color var(--transition-speed) ease,
+                transform var(--transition-speed) ease;
+}
+
+.boton-enviar:hover {
+    background-color: var(--text-color);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .contacto-seccion {
+        padding: 1rem 1.2rem 3rem;
+    }
+
+    .formulario {
+        padding: 1.3rem;
+    }
+}

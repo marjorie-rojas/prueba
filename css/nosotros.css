@@ -1,0 +1,85 @@
+main {
+    min-height: 65vh;
+}
+
+.page-intro {
+    max-width: 760px;
+    margin: 0 auto 2.5rem;
+    text-align: center;
+    padding: 3rem 2rem 0;
+}
+
+.page-intro h1, .about-text h2, .info-card h2{
+    font-family: var(--font-accent);
+    line-height: 1.2;
+}
+
+
+.etiqueta {
+    color: var(--accent-color);
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+.seccion {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.card {
+    flex: 1 1 280px;
+    max-width: 350px;
+    padding: 1.5rem;
+    background-color: var(--card-bg);
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(83, 50, 50, 0.1);
+    transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+}
+
+.about-layout {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.about-text {
+    flex: 1 1 50%;
+}
+
+.about-text h2 {
+    font-size: 2.4rem;
+}
+
+.about-image {
+    flex: 1 1 45%;
+    width: 45%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.mision-vision {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.info-card {
+    padding: 2rem;
+    background-color: var(--primary-color);
+    border-radius: 14px;
+}
+
+.info-card h2 {
+    font-size: 2.2rem;
+}
+
+@media (max-width: 600px) {
+    .mision-vision { grid-template-columns: 1fr; }
+    .about-layout { flex-direction: column; }
+    .about-image { width: 100%; }
+}

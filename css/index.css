@@ -1,0 +1,50 @@
+.principal{
+    flex: 1;
+    position: relative;
+    height: 100vh;
+}
+
+
+.cajaimg {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.cajaimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.contenido {
+    position: absolute;       
+    top: 30%;                 
+    left: 50%;               
+    transform: translate(-50%, -50%); 
+    text-align: center;
+}
+
+.contenido h1 {
+    color: var(--text-color);
+    font-size: calc(var(--font-size-eslogan) * 3);
+    font-family: 'Dancing Script';
+    margin-bottom: 25px;
+}
+
+.enlace-contenido{
+    text-decoration: none;
+    color: var(--bg-color);
+    font-size: calc(var(--font-size-eslogan) * 1.3);
+    background-color: var(--text-color); 
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: var(--border-radius);
+    box-shadow: 2px 8px 15px black;
+}
+
+.enlace-contenido:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-2px);
+}
